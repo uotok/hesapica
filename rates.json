@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T18:20:42Z",
-  "updated_at_utc": "2026-12-18T18:20:42Z",
-  "generated_at_utc": "2026-12-18T18:20:42Z",
+  "updated_at": "2026-12-22T19:59:45Z",
+  "updated_at_utc": "2026-12-22T19:59:45Z",
+  "generated_at_utc": "2026-12-22T19:59:45Z",
   "source_priority": [
     "TCMB",
     "Truncgil"
   ],
   "source_updates": {
-    "tcmb": "18.12.2026",
-    "truncgil": "2026-12-18 21:20:02"
+    "tcmb": "22.12.2026",
+    "truncgil": "2026-12-22 22:59:01"
   },
   "notes": {
     "tr": "Bu dosya update_rates.py çalıştırıldığında kaynaklardan yeniden üretilir. Otomatik çalışma sıklığı sunucu/GitHub Actions zamanlayıcısına bağlıdır. Kurlar bilgilendirme amaçlıdır; kurumların işlem kurları ve makasları farklı olabilir.",
@@ -17,25 +17,25 @@
   },
   "rates_try": {
     "TRY": 1.0,
-    "USD": 51.3241,
-    "EUR": 55.0322,
-    "GBP": 65.7781,
-    "CHF": 59.3533,
-    "JPY": 0.318853,
-    "SAR": 13.6808,
-    "AED": 14.0515,
-    "CAD": 35.6088,
-    "AUD": 33.2825,
-    "CNY": 7.6991,
-    "RUB": 0.6209,
-    "KWD": 166.3805,
-    "NOK": 5.1456,
-    "SEK": 4.8943,
-    "DKK": 7.3728,
-    "QAR": 14.1538,
-    "AZN": 30.3595,
-    "XAU": 6049.72,
-    "XAG": 71.08
+    "USD": 51.467,
+    "EUR": 55.0624,
+    "GBP": 65.8509,
+    "CHF": 59.5977,
+    "JPY": 0.319366,
+    "SAR": 13.7212,
+    "AED": 14.0909,
+    "CAD": 35.8739,
+    "AUD": 33.514,
+    "CNY": 7.7171,
+    "RUB": 0.62636,
+    "KWD": 166.8976,
+    "NOK": 5.1932,
+    "SEK": 4.9202,
+    "DKK": 7.3779,
+    "QAR": 14.2018,
+    "AZN": 30.4441,
+    "XAU": 5949.85,
+    "XAG": 68.48
   },
   "rate_sources": {
     "TRY": "system",
