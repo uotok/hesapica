@@ -1,15 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T20:56:21Z",
-  "updated_at_utc": "2026-12-29T20:56:21Z",
-  "generated_at_utc": "2026-12-29T20:56:21Z",
+  "updated_at": "2026-12-31T20:40:02Z",
+  "updated_at_utc": "2026-12-31T20:40:02Z",
+  "generated_at_utc": "2026-12-31T20:40:02Z",
   "source_priority": [
-    "TCMB",
-    "Truncgil"
+    "TCMB"
   ],
   "source_updates": {
-    "tcmb": "29.12.2026",
-    "truncgil": "2026-12-29 23:56:01"
+    "tcmb": "31.12.2026",
+    "truncgil": null
   },
   "notes": {
     "tr": "Bu dosya update_rates.py çalıştırıldığında kaynaklardan yeniden üretilir. Otomatik çalışma sıklığı sunucu/GitHub Actions zamanlayıcısına bağlıdır. Kurlar bilgilendirme amaçlıdır; kurumların işlem kurları ve makasları farklı olabilir.",
@@ -17,25 +16,23 @@
   },
   "rates_try": {
     "TRY": 1.0,
-    "USD": 51.6761,
-    "EUR": 55.1496,
-    "GBP": 66.1809,
-    "CHF": 59.8507,
-    "JPY": 0.318346,
-    "SAR": 13.7696,
-    "AED": 14.1483,
-    "CAD": 36.02,
-    "AUD": 33.7581,
-    "CNY": 7.7878,
-    "RUB": 0.63211,
-    "KWD": 167.5216,
-    "NOK": 5.2159,
-    "SEK": 4.9351,
-    "DKK": 7.3897,
-    "QAR": 14.2538,
-    "AZN": 30.5678,
-    "XAU": 5885.62,
-    "XAG": 68.4
+    "USD": 51.6922,
+    "EUR": 54.7361,
+    "GBP": 65.7827,
+    "CHF": 59.4646,
+    "JPY": 0.318877,
+    "SAR": 13.7699,
+    "AED": 14.1529,
+    "CAD": 35.8777,
+    "AUD": 33.6076,
+    "CNY": 7.7973,
+    "RUB": 0.61357,
+    "KWD": 167.4391,
+    "NOK": 5.1902,
+    "SEK": 4.8998,
+    "DKK": 7.3329,
+    "QAR": 14.2548,
+    "AZN": 30.5773
   },
   "rate_sources": {
     "TRY": "system",
@@ -55,9 +52,7 @@
     "SEK": "TCMB",
     "DKK": "TCMB",
     "QAR": "TCMB",
-    "AZN": "TCMB",
-    "XAU": "Truncgil",
-    "XAG": "Truncgil"
+    "AZN": "TCMB"
   },
   "currency_meta": {
     "TRY": {
@@ -149,19 +144,9 @@
       "name_tr": "Azerbaycan Manatı",
       "name_en": "Azerbaijani Manat",
       "type": "currency"
-    },
-    "XAU": {
-      "name_tr": "Gram Altın",
-      "name_en": "Gold (Gram)",
-      "type": "metal"
-    },
-    "XAG": {
-      "name_tr": "Gümüş",
-      "name_en": "Silver",
-      "type": "metal"
     }
   },
-  "source_warnings": [
-    "Truncgil JPY ignored because its unit ratio was implausible"
+  "source_errors": [
+    "TRUNCGIL fetch failed: Expecting property name enclosed in double quotes: line 1 column 6763 (char 6762)"
   ]
 }
